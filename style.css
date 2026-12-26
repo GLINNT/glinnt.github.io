@@ -13,3 +13,6 @@ img{display:block;width:100%;height:auto}
 .go:hover{background:#37404f}a:focus-visible{outline:3px solid #14181f;outline-offset:3px}
 footer{max-width:1240px;margin:auto;padding:32px;font-size:16px}footer a{color:inherit}
 @media(max-width:760px){main{padding:36px 16px 0}section,section.b{grid-template-columns:1fr;gap:24px;padding:24px 20px}.b img{order:0}footer{padding:24px 16px}}
+.page{max-width:900px}.page>img{margin:32px 0 0}.page h2{font-size:30px;margin:56px 0 12px}.page p,.page li{max-width:62ch}.page p{margin-bottom:16px}.page .lead{margin-bottom:28px}
+.page a:not(.go){color:#1d3f8f}.page ol{padding-left:24px;margin:0 0 16px}.page li{margin-bottom:10px}code{background:#e8edf8;padding:2px 6px;overflow-wrap:anywhere}
+.wide{overflow-x:auto}td:last-child{white-space:nowrap}@media(max-width:600px){.wide td:nth-child(2),.wide th:nth-child(2){display:none}}table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:9px 14px;vertical-align:top}thead{background:#14181f;color:#fff}tbody th{font-weight:600}tbody tr:nth-child(even){background:#eef2fb}
