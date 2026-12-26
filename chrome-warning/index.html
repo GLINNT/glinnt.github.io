@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src https:; form-action 'none'; base-uri 'none'">
+<title>Will Chrome warn people about your website? Free check</title>
+<meta name="description" content="Chrome now warns people before it opens a website with no secure connection. Type your address to see if yours is affected, and get a message to send your web host.">
+<link rel="canonical" href="https://glinnt.github.io/chrome-warning/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Will Chrome warn people about your website?</h1>
+<p class="lead">Since version 154, Chrome can stop and ask people before it opens a site with no secure connection. See if yours is one of them.</p>
+<form id="f" novalidate>
+<label for="u">Your website address</label>
+<div class="row"><input id="u" type="text" inputmode="url" autocomplete="url" autocapitalize="off" spellcheck="false" placeholder="yourshop.ca"><button>Check</button></div>
+</form>
+<section id="out" aria-live="polite"></section>
+<noscript><p>This check needs JavaScript. Without it, type https:// and your address into any browser. If the page opens with no warning, you're fine.</p></noscript>
+
+<h2>What people see</h2>
+<p>Chrome tries the secure address first, the one that starts with https. If that doesn't work, it can show a full page saying the connection isn't secure, and people have to choose to go on. Some will leave instead.</p>
+<p>It doesn't happen to everyone every time. Chrome doesn't keep asking about a site someone visits often, so you may never see it on your own computer. <a href="https://blog.google/security/https-by-defau/">Google explains the change here</a>.</p>
+
+<h2>How to fix it</h2>
+<ol>
+<li><b>Ask whoever hosts your website</b> to turn on a certificate, also called SSL. Many hosts do it for free. Some charge, so ask first.</li>
+<li><b>Ask them to cover both addresses</b>, with www and without.</li>
+<li><b>Ask them to send visitors from http to https</b>, so old links still work.</li>
+<li><b>Check again here</b>, then click through your pages and look for missing pictures.</li>
+</ol>
+<p>You shouldn't have to move your website or change your email to fix this.</p>
+
+<h2>How this check works</h2>
+<p>Your browser tries to open the secure address, with www and without. It also asks Google's public DNS service whether the address exists and which company looks after it. We don't have a server, so we never see what you type.</p>
+<p>A few secure sites block checks like this one, so if we can't get through, we ask you to open the address yourself to be sure.</p>
+</main>
+<footer><a href="/">More free tools</a> Copyright 2026 GLINNT. Not connected to Google.</footer>
+<script src="check.js"></script>
+</body>
+</html>
