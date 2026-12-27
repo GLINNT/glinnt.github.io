@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
 <title>Privacy: Syllabell</title>
-<meta name="description" content="What the Syllabell browser add-on and app save, where it stays and how to delete it.">
+<meta name="description" content="What the Syllabell browser add-on and apps save, where it stays and how to delete it.">
 <link rel="canonical" href="https://glinnt.github.io/syllabell/privacy.html">
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -25,6 +25,18 @@
 
 <h2>What the desktop app does differently</h2>
 <p>The app keeps a Moodle key on your computer so it can check every hour. It sends that key only to your school's Moodle. It can also save new PDFs to a folder on your computer. Run <code>syllabell forget</code> to delete the key and turn it off. Files it already saved stay until you delete them.</p>
+
+<h2>The Android app</h2>
+<p>The Android app is still being tested and isn't on Google Play yet. This is how it works:</p>
+<ul>
+<li><strong>Signing in.</strong> You sign in on your school's own page inside the app. The app doesn't read or save your password. Your phone keeps you signed in with cookies, like a browser does.</li>
+<li><strong>What it saves on your phone.</strong> Your school, course names, titles, links, due dates, what it has already seen, and short outlines of files you asked about.</li>
+<li><strong>Files.</strong> It opens a file only when you tap <strong>What's in it?</strong> Your school may count that as you viewing it. The file is read on your phone. The app doesn't save it, but the built-in browser may keep a temporary copy.</li>
+<li><strong>Calendar.</strong> Off unless you turn it on. Then it adds due dates to the calendar you pick and updates the ones it added. It looks at your list of calendars and at its own events, and nothing it finds there is sent to us. If that calendar syncs, for example with Google, the due dates sync too.</li>
+<li><strong>Background checks and notifications.</strong> Off unless you turn them on. The check goes from your phone straight to your school.</li>
+<li><strong>What others receive.</strong> Your school's site sees your visits, as it would in a browser. Pages open in Android's built-in browser, which can check addresses against Google's list of dangerous sites.</li>
+</ul>
+<p>To delete it all, open <strong>Settings</strong> and press <strong>Change school</strong>. That removes what was saved and signs you out. Due dates already in your calendar stay until you delete them. Removing the app deletes its data too.</p>
 
 <h2>Changes and questions</h2>
 <p>If this ever changes, this page will say so first. Last changed December 26, 2026. Ask anything <a href="https://github.com/GLINNT/syllabell/issues">on GitHub</a>, but don't post private details there, because it's public.</p>
